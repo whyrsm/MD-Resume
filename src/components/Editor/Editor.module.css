@@ -1,0 +1,25 @@
+.wrapper {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor {
+  flex: 1;
+  overflow: auto;
+}
+
+.editor .cm-editor {
+  height: 100%;
+}
+
+.editor .cm-editor .cm-scroller {
+  font-family: "SF Mono", "Fira Code", "Cascadia Code", monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.editor .cm-editor.cm-focused {
+  outline: none;
+}

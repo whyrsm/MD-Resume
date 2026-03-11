@@ -1,0 +1,43 @@
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .preview-container,
+  .preview-container * {
+    visibility: visible;
+  }
+
+  .preview-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    overflow: visible;
+  }
+
+  .preview-container .cv-page {
+    padding: 0;
+    max-width: none;
+    box-shadow: none;
+  }
+
+  .toolbar,
+  .editor-container {
+    display: none !important;
+  }
+
+  @page {
+    size: letter;
+    margin: 0.75in 1in;
+  }
+
+  h2 {
+    page-break-after: avoid;
+  }
+
+  li,
+  p {
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,12 @@
+.wrapper {
+  height: 100%;
+  overflow: auto;
+  background: #e8e8e8;
+  padding: 24px;
+}
+
+.page {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+  min-height: 11in;
+}

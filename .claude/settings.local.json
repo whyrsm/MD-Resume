@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/wrismawan/Work/98-Playground/MD-Resume -type f -not -path '*/\\\\.git/*' 2>/dev/null | head -50)",
+      "Bash(find /Users/wrismawan/Work/98-Playground/MD-Resume -name \".*\" -type f 2>/dev/null | grep -v \"\\\\.git\" | sort)",
+      "Bash(cat /Users/wrismawan/Work/98-Playground/MD-Resume/.claude/* 2>/dev/null; ls -la /Users/wrismawan/Work/98-Playground/MD-Resume/.claude/)",
+      "Bash(which bun:*)",
+      "Bash(bun init:*)",
+      "Bash(bun add:*)",
+      "Bash(bun run:*)"
+    ]
+  }
+}

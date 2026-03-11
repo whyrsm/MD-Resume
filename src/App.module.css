@@ -1,0 +1,61 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex: 1;
+  overflow: hidden;
+}
+
+.editorPane {
+  overflow: hidden;
+  border-right: 1px solid #ddd;
+}
+
+.previewPane {
+  overflow: hidden;
+}
+
+/* Responsive: stack as tabs on small screens */
+@media (max-width: 768px) {
+  .main {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .tabs {
+    display: flex;
+    background: #2a2a3e;
+    flex-shrink: 0;
+  }
+
+  .tab {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    color: #999;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .tabActive {
+    color: #fff;
+    border-bottom: 2px solid #4a6cf7;
+  }
+
+  .hidden {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .tabs {
+    display: none;
+  }
+}

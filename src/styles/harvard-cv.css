@@ -1,0 +1,82 @@
+.cv-page {
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 10.5pt;
+  line-height: 1.35;
+  color: #000;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 0.75in 1in;
+  background: #fff;
+}
+
+.cv-page h1.cv-name {
+  text-align: center;
+  font-size: 24pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.15em;
+  line-height: 1.1;
+}
+
+.cv-page p.cv-contact {
+  text-align: center;
+  font-size: 10pt;
+  color: #333;
+  margin-bottom: 0.8em;
+}
+
+.cv-page h2.cv-section {
+  text-transform: uppercase;
+  font-size: 11pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #000;
+  padding-bottom: 0.1em;
+  margin-top: 0.7em;
+  margin-bottom: 0.35em;
+}
+
+.cv-page h3 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin-top: 0.3em;
+  margin-bottom: 0.1em;
+}
+
+.cv-page p {
+  margin-bottom: 0.25em;
+}
+
+.cv-page strong {
+  font-weight: 700;
+}
+
+.cv-page em {
+  font-style: italic;
+}
+
+.cv-page ul {
+  list-style: disc;
+  margin-left: 1.5em;
+  margin-bottom: 0.3em;
+}
+
+.cv-page ul li {
+  margin-bottom: 0.1em;
+}
+
+.cv-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cv-page a:hover {
+  text-decoration: underline;
+}
+
+.cv-page hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 0.6em 0;
+}
