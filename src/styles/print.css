@@ -1,30 +1,44 @@
 @media print {
-  body * {
-    visibility: hidden;
+  /* Hide toolbar, tabs, editor */
+  .toolbar,
+  [data-print="hide"] {
+    display: none !important;
   }
 
-  .preview-container,
-  .preview-container * {
-    visibility: visible;
+  /* Reset all layout constraints */
+  html,
+  body,
+  #root {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  [data-print="app"] {
+    display: block !important;
+    height: auto !important;
+  }
+
+  [data-print="main"] {
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  [data-print="preview"] {
+    display: block !important;
+    overflow: visible !important;
   }
 
   .preview-container {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    overflow: visible;
+    overflow: visible !important;
+    padding: 0 !important;
+    background: #fff !important;
   }
 
-  .preview-container .cv-page {
-    padding: 0;
-    max-width: none;
-    box-shadow: none;
-  }
-
-  .toolbar,
-  .editor-container {
-    display: none !important;
+  .cv-page {
+    padding: 0 !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    min-height: auto !important;
   }
 
   @page {

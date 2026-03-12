@@ -46,13 +46,13 @@ export default function App() {
   }, []);
 
   return (
-    <div className={styles.app}>
+    <div className={styles.app} data-print="app">
       <Toolbar
         onExportPdf={exportPdf}
         onDownloadMd={handleDownloadMd}
         onReset={handleReset}
       />
-      <div className={styles.tabs}>
+      <div className={styles.tabs} data-print="hide">
         <button
           className={`${styles.tab} ${activeTab === "editor" ? styles.tabActive : ""}`}
           onClick={() => setActiveTab("editor")}
@@ -66,14 +66,16 @@ export default function App() {
           Preview
         </button>
       </div>
-      <div className={styles.main}>
+      <div className={styles.main} data-print="main">
         <div
-          className={`${styles.editorPane} editor-container ${activeTab !== "editor" ? styles.hidden : ""}`}
+          className={`${styles.editorPane} ${activeTab !== "editor" ? styles.hidden : ""}`}
+          data-print="hide"
         >
           <Editor value={markdown} onChange={handleChange} />
         </div>
         <div
           className={`${styles.previewPane} ${activeTab !== "preview" ? styles.hidden : ""}`}
+          data-print="preview"
         >
           <Preview markdown={markdown} />
         </div>
